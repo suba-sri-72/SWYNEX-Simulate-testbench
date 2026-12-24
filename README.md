@@ -199,7 +199,7 @@ Synopsys VCS is used to compile and simulate the Verilog design and testbench.
 ### Step 1: Compile the Design and Testbench
 
 ```bash
-vcs digital_controller.v digital_controller_tb.v -o simv
+vcs digital_controller.v tb.v -o simv
 ```
 
 This command compiles the design and testbench and generates the simulation executable.
@@ -279,7 +279,7 @@ The waveform provides a visual representation of the input stimulus and correspo
 SWYNEX-VLSI-Task-03/
 │
 ├── digital_controller.v
-├── digital_controller_tb.v
+├── tb.v
 ├── validation-template-completed.csv
 ├── README.md
 │
